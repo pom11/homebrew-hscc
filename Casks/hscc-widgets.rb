@@ -1,8 +1,8 @@
 cask "hscc-widgets" do
-  version "1.4.4"
-  sha256 "6b9352723059259daa0ba55d603ce39dd6c4f81e1869777d99f555695485475b"
+  version "1.5.0"
+  sha256 "0633f17674c79ea21f81a2c7b2ccfb76b5982c0ee3728b1e2054f2126b525cb7"
 
-  url "https://github.com/pom11/hscc/releases/download/apps-v1.4.4/HSCC-Widgets-1.4.4.zip"
+  url "https://github.com/pom11/hscc/releases/download/apps-v1.5.0/HSCC-Widgets-1.5.0.zip"
   name "HSCC Widgets"
   desc "Menu bar client and desktop widgets for an HSCC cluster"
   homepage "https://github.com/pom11/hscc"
