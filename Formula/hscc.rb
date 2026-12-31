@@ -3,8 +3,8 @@ class Hscc < Formula
 
   desc "Hermes Spark Cluster Control — CLI and daemon for a DGX Spark fleet"
   homepage "https://github.com/pom11/hscc"
-  url "https://github.com/pom11/hscc/archive/refs/tags/v2.26.1.tar.gz"
-  sha256 "eaaf76b347f24ad4f86469d8367b7f96cab9789859d5728a5d6b9b431fe4c3fa"
+  url "https://github.com/pom11/hscc/archive/refs/tags/v2.26.2.tar.gz"
+  sha256 "4498f204b36ce86b0cf9d4f5ab1627190902481eb081210a13821d5034f55a35"
   license "MIT"
 
   livecheck do
